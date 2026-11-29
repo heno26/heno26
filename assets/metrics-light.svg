@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" role="img" aria-labelledby="t">
+  <title id="t">DEPI capstone at a glance: four integrated weeks, three local LLMs benchmarked, 19 correlated cases, 26 of 26 integration tests and 20 of 20 dashboard API tests passed in the final recorded run.</title>
+  <rect x="1" y="1" width="118" height="118" rx="14" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  <text x="18" y="54" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#0B6E80">4</text>
+  <text x="18" y="82" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0D1B2A" font-weight="600">integrated</text>
+  <text x="18" y="102" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#44586B">weeks</text>
+  <rect x="137" y="1" width="148" height="118" rx="14" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  <text x="154" y="54" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#0B6E80">3</text>
+  <text x="154" y="82" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0D1B2A" font-weight="600">local LLMs</text>
+  <text x="154" y="102" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#44586B">benchmarked</text>
+  <rect x="303" y="1" width="148" height="118" rx="14" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  <text x="320" y="54" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#0B6E80">19</text>
+  <text x="320" y="82" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0D1B2A" font-weight="600">correlated</text>
+  <text x="320" y="102" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#44586B">cases</text>
+  <rect x="469" y="1" width="170" height="118" rx="14" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  <text x="486" y="54" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#0B6E80">26/26</text>
+  <text x="486" y="82" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#0D1B2A" font-weight="600">integration tests</text>
+  <text x="486" y="102" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#44586B">20/20 API tests</text>
+</svg>

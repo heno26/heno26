@@ -1,45 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="t d">
-  <title id="t">Mohammed El-Henawi — Cybersecurity and software development</title>
-  <desc id="d">Banner with the name and role, and a three-step motif: an AI-suggested signal is verified against evidence and ends with a human decision.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">Mohammed El-Henawi: cybersecurity and software development</title>
+  <desc id="d">Profile banner. Aspiring SOC and Incident Response Analyst. A three-step motif reads signal, evidence, decision: AI assists, humans decide.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F7FAFC"/><stop offset="1" stop-color="#E9F1F5"/>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7FAFC"/><stop offset="1" stop-color="#E8F0F4"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="998" height="318" rx="18" fill="url(#bg)" stroke="#CFDBE3" stroke-width="2"/>
-  <!-- faint ruled lines -->
-  <g stroke="#0D1B2A" stroke-opacity="0.05" stroke-width="1">
-    <line x1="56" y1="262" x2="944" y2="262"/><line x1="56" y1="40" x2="944" y2="40"/>
-  </g>
-  <rect x="56" y="64" width="44" height="5" rx="2.5" fill="#0B7285"/>
-  <text x="56" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="3" fill="#0B7285" font-weight="600">CYBERSECURITY  ·  SOFTWARE DEVELOPMENT</text>
-  <text x="56" y="176" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="#0D1B2A" letter-spacing="-1">Mohammed</text>
-  <text x="56" y="236" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="#0D1B2A" letter-spacing="-1">El-Henawi</text>
-  <text x="56" y="292" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#4A5D70">Aspiring SOC &amp; Incident Response Analyst  ·  Cairo, Egypt</text>
+  <rect x="1" y="1" width="998" height="358" rx="20" fill="url(#g)" stroke="#CBD8E1" stroke-width="2"/>
+  <rect x="56" y="52" width="44" height="5" rx="2.5" fill="#0B6E80"/>
+  <text x="56" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="3" font-weight="700" fill="#0B6E80">CYBERSECURITY  ·  SOFTWARE DEVELOPMENT</text>
+  <text x="56" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#0D1B2A">Mohammed El-Henawi</text>
+  <text x="56" y="214" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="500" fill="#44586B">Aspiring SOC &amp; Incident Response Analyst</text>
 
-  <!-- motif: signal -> evidence -> decision -->
-  <g transform="translate(560,0)">
-    <!-- AI suggestion arc (dashed) -->
-    <path d="M 70 168 C 130 80, 250 80, 310 150" fill="none" stroke="#0B7285" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round" opacity="0.8"/>
-    <text x="190" y="80" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#4A5D70">model suggests</text>
-    <!-- verified path (solid) -->
-    <line x1="70" y1="180" x2="210" y2="180" stroke="#0B7285" stroke-width="3" stroke-linecap="round"/>
-    <line x1="210" y1="180" x2="350" y2="180" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
-    <!-- node 1 : signal -->
-    <circle cx="70" cy="180" r="30" fill="#FFFFFF" stroke="#0B7285" stroke-width="3"/>
-    <circle cx="70" cy="180" r="9" fill="#0B7285"/>
-    <circle cx="70" cy="180" r="19" fill="none" stroke="#0B7285" stroke-width="1.5" opacity="0.5"/>
-    <!-- node 2 : evidence -->
-    <rect x="178" y="148" width="64" height="64" rx="12" transform="rotate(45 210 180)" fill="#D3EBEF" stroke="#0B7285" stroke-width="3"/>
-    <path d="M 196 181 L 206 191 L 226 168" fill="none" stroke="#0B7285" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- node 3 : human decision -->
-    <circle cx="350" cy="180" r="34" fill="#FBE7CF" stroke="#B45309" stroke-width="3"/>
-    <circle cx="350" cy="171" r="9" fill="#B45309"/>
-    <path d="M 332 199 C 332 186, 368 186, 368 199" fill="#B45309"/>
-    <!-- labels -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" text-anchor="middle" fill="#0D1B2A" font-weight="600">
-      <text x="70" y="248">signal</text><text x="210" y="248">evidence</text><text x="350" y="248">decision</text>
-    </g>
-    <text x="210" y="292" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#B45309">AI assists. Humans decide.</text>
+  <line x1="150" y1="278" x2="500" y2="278" stroke="#0B6E80" stroke-width="3" stroke-linecap="round"/>
+  <line x1="500" y1="278" x2="850" y2="278" stroke="#A8460A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="150" cy="278" r="26" fill="#FFFFFF" stroke="#0B6E80" stroke-width="3"/>
+  <circle cx="150" cy="278" r="8" fill="#0B6E80"/>
+  <rect x="472" y="250" width="56" height="56" rx="11" transform="rotate(45 500 278)" fill="#D6ECF0" stroke="#0B6E80" stroke-width="3"/>
+  <path d="M 487 279 L 496 288 L 514 267" fill="none" stroke="#0B6E80" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="850" cy="278" r="30" fill="#FBE8D2" stroke="#A8460A" stroke-width="3"/>
+  <circle cx="850" cy="270" r="8" fill="#A8460A"/>
+  <path d="M 835 292 C 835 280, 865 280, 865 292" fill="#A8460A"/>
+  <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="150" y="332" font-size="19" font-weight="700" fill="#0D1B2A">Signal</text>
+    <text x="500" y="332" font-size="19" font-weight="700" fill="#0D1B2A">Evidence</text>
+    <text x="850" y="332" font-size="19" font-weight="700" fill="#0D1B2A">Decision</text>
   </g>
+  <text x="944" y="94" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#A8460A">AI assists. Humans decide.</text>
 </svg>

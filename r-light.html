@@ -1,0 +1,211 @@
+<html><head><meta charset="utf-8"><base href="file:///home/user/profile-repo/"><style>
+body{margin:0;background:#fff;color:#1f2328;font:16px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:24px}
+main{max-width:860px;margin:auto}a{color:#4493f8}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:8px 13px}
+h2{border-bottom:1px solid #d0d7de;padding-bottom:.3em}h3{margin-top:24px}hr{border:0;border-top:1px solid #d0d7de}blockquote{border-left:4px solid #d0d7de;margin:0;padding:0 1em;opacity:.85}
+code{background:#eff1f3;padding:.2em .4em;border-radius:6px;font-size:85%}img{max-width:100%}
+</style></head><body><main>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Mohammed El-Henawi: cybersecurity and software development. Aspiring SOC and Incident Response Analyst. Signal, evidence, decision: AI assists, humans decide." src="assets/hero-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="#flagship"><b>Flagship</b></a> &nbsp;·&nbsp;
+  <a href="#selected-projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#technology"><b>Technology</b></a> &nbsp;·&nbsp;
+  <a href="#education-and-training"><b>Education</b></a> &nbsp;·&nbsp;
+  <a href="#contact"><b>Contact</b></a>
+</p>
+
+<h2 id="security-tooling-and-the-software-behind-it">Security tooling,
+and the software behind it</h2>
+<p>I'm a cybersecurity student in Cairo, aiming for a <strong>SOC /
+Incident Response Analyst</strong> role. The problem I keep returning
+to: how can automation and local AI shorten an analyst's triage
+<em>without</em> replacing their judgement? My flagship project answers
+it with a lab where every alert is checked against SIEM evidence before
+a model sees it, and every response is simulated and gated by human
+approval.</p>
+<p>The same habits carry into my web work: React and Supabase
+applications (a security dashboard, a booking platform, a store) built
+with tests, written limits and honest demos.</p>
+<p><strong>Open to:</strong> SOC and incident-response roles · technical
+internships · security-automation projects · relevant freelance software
+development</p>
+<hr />
+<h2 id="flagship">Flagship</h2>
+<h3
+id="ai-assisted-soc-automation--full-incident-response-capstone">AI-Assisted
+SOC Automation &amp; Full Incident Response Capstone</h3>
+<p><em>Digital Egypt Pioneers Initiative (DEPI) · Cyber Security
+Incident Response Analyst track</em>  →  <strong><a
+href="https://github.com/heno26/DEPI-AI-SOC-Capstone">View the
+repository</a></strong></p>
+<p>A local-first, four-week SOC lab that carries a security alert from
+SIEM detection to a documented incident-response outcome, with evidence
+checks and human approval wherever AI is involved. No data leaves the
+machine.</p>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img alt="At a glance: four integrated weeks, three local LLMs benchmarked, 19 correlated cases, 26 of 26 integration tests and 20 of 20 dashboard API tests passed in the final recorded run." src="assets/metrics-light.svg" width="640">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img alt="Pipeline in seven steps: replayed datasets, OpenObserve SIEM with five SQL detection rules, authenticated webhook receivers, an evidence check that re-queries the SIEM, local LLM triage, SOAR playbooks, then human validation in a Flask analyst dashboard. Responses are simulated only." src="assets/pipeline-light.svg" width="640">
+</picture>
+</p>
+
+<p><strong>What it demonstrates</strong></p>
+<ul>
+<li><strong>Evidence before AI.</strong> Receivers re-query OpenObserve
+for every webhook alert before the local model is asked, and unsupported
+claims are flagged for analyst review.</li>
+<li><strong>Model selection by testing.</strong> Llama 3.2 3B, Mistral
+7B and Phi-3 Mini were compared on 13 synthetic SOC cases, with manual
+accuracy and hallucination review, before Mistral 7B was chosen.</li>
+<li><strong>Auditable automation.</strong> Two SOAR designs: a
+dispatcher (4 playbooks, idempotent tickets, append-only audit log) and
+an orchestrator (5 playbooks, typed approval bound to a plan hash,
+simulated responses with receipts).</li>
+<li><strong>A full incident-response outcome.</strong> 19 correlated
+cases, 192 timeline events, 66 observables and 62 response items, mapped
+to MITRE ATT&amp;CK and a NIST / SANS lifecycle, in a Flask dashboard
+with salted-hash accounts, CSRF tokens and login lockout.</li>
+</ul>
+<p><code>Python</code> <code>PowerShell</code> <code>Ollama</code>
+<code>OpenObserve</code> <code>Flask</code>
+<code>MITRE ATT&amp;CK</code> <code>NIST SP 800-61</code>
+<code>SANS PICERL</code></p>
+<blockquote>
+<p><strong>Scope, stated plainly.</strong> This is an educational lab on
+replayed public and lab datasets, not a production SOC. No response
+action is executed. Weeks 2 to 4 exchange data through files. A fresh
+live end-to-end alert was not exercised in the final run. Test counts
+are those recorded in the repository's own documentation for its final
+Windows lab run.</p>
+</blockquote>
+<hr />
+<h2 id="selected-projects">Selected projects</h2>
+<table>
+<tr>
+<td width="84" valign="top"><img src="assets/tile-cyberwatch.svg" width="72" alt=""></td>
+<td valign="top">
+<b>02 · CyberWatch</b><br>
+React-based cybersecurity operations dashboard: alert triage, incident workflows, device risk and threat-intel views on simulated data.<br>
+<sub><b>Demonstrates:</b> security-domain modelling, reducer and selector state design, accessible light and dark theming.</sub><br>
+<code>React 19</code> <code>Recharts</code> <code>React Router</code> <code>Vite</code><br>
+<a href="https://github.com/heno26/cyberwatch-react-dashboard">Repository</a> · <a href="https://heno26.github.io/cyberwatch-react-dashboard/">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="84" valign="top"><img src="assets/tile-portfolio.svg" width="72" alt=""></td>
+<td valign="top">
+<b>03 · Personal Portfolio</b><br>
+Professional portfolio site with honest status labels, project case studies and CI deployment to GitHub Pages.<br>
+<sub><b>Demonstrates:</b> front-end engineering with component tests, linting and a documented deployment workflow.</sub><br>
+<code>React 19</code> <code>Vite</code> <code>Vitest</code> <code>GitHub Actions</code><br>
+<a href="https://github.com/heno26/portfolio">Repository</a> · <a href="https://heno26.github.io/portfolio/">Live site</a>
+</td>
+</tr>
+<tr>
+<td width="84" valign="top"><img src="assets/tile-serviceflow.svg" width="72" alt=""></td>
+<td valign="top">
+<b>04 · ServiceFlow</b><br>
+Business management and booking platform: guest booking wizard, role-based admin dashboard, invoices and a customer portal.<br>
+<sub><b>Demonstrates:</b> full-stack architecture and access-control design. Demo mode is tested (18 automated tests); the Supabase schema, RLS policies and Edge Function are written but not yet verified against a live project.</sub><br>
+<code>React 19</code> <code>TanStack Query</code> <code>zod</code> <code>Supabase</code><br>
+<a href="https://github.com/heno26/serviceflow-business-platform">Repository</a> · <a href="https://heno26.github.io/serviceflow-business-platform/">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="84" valign="top"><img src="assets/tile-velora.svg" width="72" alt=""></td>
+<td valign="top">
+<b>05 · VELORA</b><br>
+E-commerce application with a storefront (search, filters, cart, checkout, accounts) and an admin dashboard for products and orders.<br>
+<sub><b>Demonstrates:</b> delivery at application scale, with documented Supabase setup and security headers. Runs in Demo Mode.</sub><br>
+<code>React</code> <code>Supabase</code> <code>Recharts</code> <code>Vite</code><br>
+<a href="https://github.com/heno26/velora-ecommerce">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="84" valign="top"><img src="assets/tile-flowtask.svg" width="72" alt=""></td>
+<td valign="top">
+<b>06 · FlowTask Pro</b><br>
+Vanilla JavaScript productivity app: Kanban board, task list, calendar and analytics with local persistence and JSON backup.<br>
+<sub><b>Demonstrates:</b> fundamentals without a framework: ES modules, drag and drop, a hand-built calendar on the Date API.</sub><br>
+<code>JavaScript</code> <code>HTML</code> <code>CSS</code><br>
+<a href="https://github.com/heno26/flowtask-pro-vanilla-js">Repository</a> · <a href="https://heno26.github.io/flowtask-pro-vanilla-js/">Live demo</a>
+</td>
+</tr>
+</table>
+
+<p><sub>Demos run on simulated or locally seeded data. Nothing here is a
+production deployment.</sub></p>
+<hr />
+<h2 id="technology">Technology</h2>
+<table>
+<tr>
+<td width="56" valign="top"><img src="assets/icon-security.svg" width="36" alt=""></td>
+<td valign="top"><b>Security operations</b><br>OpenObserve · SIEM · SOAR · detection rules · MITRE ATT&amp;CK · incident response</td>
+</tr>
+<tr>
+<td width="56" valign="top"><img src="assets/icon-automation.svg" width="36" alt=""></td>
+<td valign="top"><b>Security automation and AI</b><br>Python · PowerShell · Ollama · local LLMs · Flask · evidence validation</td>
+</tr>
+<tr>
+<td width="56" valign="top"><img src="assets/icon-software.svg" width="36" alt=""></td>
+<td valign="top"><b>Software development</b><br>JavaScript · React · HTML · CSS · Vite · Supabase</td>
+</tr>
+<tr>
+<td width="56" valign="top"><img src="assets/icon-engineering.svg" width="36" alt=""></td>
+<td valign="top"><b>Engineering and quality</b><br>Git · GitHub · GitHub Actions · Vitest · testing · technical documentation</td>
+</tr>
+<tr>
+<td width="56" valign="top"><img src="assets/icon-networking.svg" width="36" alt=""></td>
+<td valign="top"><b>Networking</b><br>Networking fundamentals · Cisco Packet Tracer · CCNA studies</td>
+</tr>
+</table>
+
+<hr />
+<h2 id="education-and-training">Education and training</h2>
+<p><strong>Academic education</strong></p>
+<ul>
+<li>B.Sc. in Cybersecurity, Arab Open University (expected July
+2028)</li>
+</ul>
+<p><strong>Completed courses</strong></p>
+<ul>
+<li>Cisco Networking Academy: Introduction to Cybersecurity; Networking
+Basics</li>
+<li>AMIDEAST English Level 12 (C1 / Advanced)</li>
+</ul>
+<p><strong>Ongoing training</strong></p>
+<ul>
+<li>DEPI, Cyber Security Incident Response Analyst track (capstone
+awaiting academic defense)</li>
+<li>Cisco CCNA studies (not yet certified)</li>
+</ul>
+<p><strong>Current technical development</strong></p>
+<ul>
+<li>SOC analyst workflows · incident response practice · Linux for
+security · network traffic analysis · SIEM concepts · security
+investigation practice</li>
+</ul>
+<hr />
+<h2 id="contact">Contact</h2>
+<p><strong>Looking for:</strong> cybersecurity and SOC /
+incident-response roles · technical internships · security-automation
+projects · relevant freelance software development.</p>
+<p><a
+href="https://www.linkedin.com/in/mohammed-el-henawi-2626602bb"><strong>LinkedIn</strong></a>
+ ·  <a
+href="https://heno26.github.io/portfolio/"><strong>Portfolio</strong></a>
+ ·  <a
+href="mailto:mohammedelhenawi2@gmail.com"><strong>Email</strong></a></p>
+<p><sub>Visuals on this page are original SVGs generated by
+<a href="tools/generate_assets.py"><code>tools/generate_assets.py</code></a>.</sub></p>
+</main></body></html>

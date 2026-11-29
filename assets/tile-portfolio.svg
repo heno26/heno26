@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Abstract browser window with a hero block and three content cards">
+  <rect x="1.5" y="1.5" width="157" height="157" rx="22" fill="#0F1B2A" stroke="#27405A" stroke-width="3"/>
+  <rect x="20" y="26" width="120" height="108" rx="10" fill="none" stroke="#5F7B96" stroke-width="3"/>
+  <line x1="20" y1="48" x2="140" y2="48" stroke="#5F7B96" stroke-width="3"/>
+  <circle cx="32" cy="37" r="3.5" fill="#F6AD55"/><circle cx="43" cy="37" r="3.5" fill="#4FD1C5"/><circle cx="54" cy="37" r="3.5" fill="#5F7B96"/>
+  <rect x="32" y="58" width="62" height="9" rx="4.5" fill="#4FD1C5"/><rect x="32" y="73" width="86" height="6" rx="3" fill="#5F7B96"/>
+  <rect x="32" y="92" width="26" height="30" rx="5" fill="#17304A"/><rect x="67" y="92" width="26" height="30" rx="5" fill="#17304A"/><rect x="102" y="92" width="26" height="30" rx="5" fill="#17304A"/>
+  <path d="M 36 106 L 41 111 L 50 99" fill="none" stroke="#4FD1C5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
