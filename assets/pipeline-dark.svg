@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" role="img" aria-labelledby="t d">
+  <title id="t">DEPI capstone pipeline</title>
+  <desc id="d">Replayed datasets feed an OpenObserve SIEM with SQL detection rules. Authenticated webhook receivers re-verify each alert against SIEM records, then a local model produces an AI-assisted triage report. SOAR playbooks create tickets and simulated responses, a human validates every decision, and a Flask analyst dashboard presents the incidents mapped to MITRE ATT&amp;CK.</desc>
+  <rect x="1" y="1" width="898" height="394" rx="18" fill="#0B1220" stroke="#243447" stroke-width="2"/>
+  <text x="40" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2.5" font-weight="600" fill="#4FD1C5">PIPELINE  ·  LOCAL-FIRST LAB</text>
+  <rect x="40" y="64" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="58" y="98" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">Replayed datasets</text>
+  <text x="58" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">public / lab security data</text>
+  <line x1="306" y1="106.0" x2="309" y2="106.0" stroke="#4FD1C5" stroke-width="2.5"/><path d="M 301 100.0 L 313 106.0 L 301 112.0 z" fill="#4FD1C5"/>
+  <rect x="319" y="64" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="337" y="98" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">OpenObserve SIEM</text>
+  <text x="337" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">5 SQL detection rules</text>
+  <line x1="585" y1="106.0" x2="588" y2="106.0" stroke="#4FD1C5" stroke-width="2.5"/><path d="M 580 100.0 L 592 106.0 L 580 112.0 z" fill="#4FD1C5"/>
+  <rect x="598" y="64" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="616" y="98" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">Webhook receivers</text>
+  <text x="616" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">authenticated · Python</text>
+  <path d="M 729.0 152 L 729.0 178 L 171.0 178 L 171.0 188" fill="none" stroke="#4FD1C5" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 165.0 180 L 171.0 193 L 177.0 180 z" fill="#4FD1C5"/>
+  <rect x="40" y="196" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="58" y="230" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">Evidence check</text>
+  <text x="58" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">re-query SIEM per alert</text>
+  <line x1="306" y1="238.0" x2="309" y2="238.0" stroke="#4FD1C5" stroke-width="2.5"/><path d="M 301 232.0 L 313 238.0 L 301 244.0 z" fill="#4FD1C5"/>
+  <rect x="319" y="196" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="337" y="230" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">Local LLM triage</text>
+  <text x="337" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">Ollama · Mistral 7B</text>
+  <line x1="585" y1="238.0" x2="588" y2="238.0" stroke="#4FD1C5" stroke-width="2.5"/><path d="M 580 232.0 L 592 238.0 L 580 244.0 z" fill="#4FD1C5"/>
+  <rect x="598" y="196" width="262" height="84" rx="12" fill="#101B2A" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="616" y="230" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#E8EEF4">SOAR playbooks</text>
+  <text x="616" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">dispatcher + orchestrator</text>
+  <path d="M 729.0 284 L 729.0 304" stroke="#F6AD55" stroke-width="2.5"/><path d="M 723.0 298 L 729.0 310 L 735.0 298 z" fill="#F6AD55"/>
+  <rect x="40" y="314" width="820" height="54" rx="12" fill="#3A2A17" stroke="#F6AD55" stroke-width="2"/>
+  <text x="60" y="338" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#E8EEF4">Human validation  →  Flask analyst dashboard</text>
+  <text x="60" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#93A4B6">approve / reject · MITRE ATT&amp;CK · NIST / SANS lifecycle · responses are simulated only</text>
+</svg>
