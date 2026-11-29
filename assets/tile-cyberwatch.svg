@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Abstract dashboard motif: summary cards, a trend line with one flagged point, severity bars">
+  <rect x="1.5" y="1.5" width="157" height="157" rx="22" fill="#0F1B2A" stroke="#27405A" stroke-width="3"/>
+  <rect x="22" y="24" width="32" height="22" rx="5" fill="#17304A"/><rect x="64" y="24" width="32" height="22" rx="5" fill="#17304A"/><rect x="106" y="24" width="32" height="22" rx="5" fill="#17304A"/>
+  <circle cx="30" cy="35" r="4" fill="#4FD1C5"/><circle cx="72" cy="35" r="4" fill="#4FD1C5"/><circle cx="114" cy="35" r="4" fill="#F6AD55"/>
+  <polyline points="22,104 46,92 68,98 92,72 116,80 138,58" fill="none" stroke="#4FD1C5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="72" r="7" fill="#0F1B2A" stroke="#F6AD55" stroke-width="3.5"/>
+  <rect x="22" y="120" width="116" height="6" rx="3" fill="#17304A"/><rect x="22" y="120" width="70" height="6" rx="3" fill="#4FD1C5"/>
+  <rect x="22" y="134" width="116" height="6" rx="3" fill="#17304A"/><rect x="22" y="134" width="34" height="6" rx="3" fill="#F6AD55"/>
+</svg>

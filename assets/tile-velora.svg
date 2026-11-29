@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Abstract storefront: shopping bag above a grid of product tiles">
+  <rect x="1.5" y="1.5" width="157" height="157" rx="22" fill="#0F1B2A" stroke="#27405A" stroke-width="3"/>
+  <path d="M 62 52 L 62 42 C 62 28, 98 28, 98 42 L 98 52" fill="none" stroke="#F6AD55" stroke-width="4" stroke-linecap="round"/>
+  <rect x="48" y="50" width="64" height="38" rx="8" fill="#17304A" stroke="#F6AD55" stroke-width="3.5"/>
+  <rect x="24" y="100" width="34" height="34" rx="7" fill="#17304A"/><rect x="63" y="100" width="34" height="34" rx="7" fill="#17304A"/><rect x="102" y="100" width="34" height="34" rx="7" fill="#17304A"/>
+  <rect x="29" y="124" width="14" height="4" rx="2" fill="#4FD1C5"/><rect x="68" y="124" width="14" height="4" rx="2" fill="#4FD1C5"/><rect x="107" y="124" width="14" height="4" rx="2" fill="#4FD1C5"/>
+</svg>

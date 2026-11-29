@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Abstract Kanban board with three columns and one card being moved">
+  <rect x="1.5" y="1.5" width="157" height="157" rx="22" fill="#0F1B2A" stroke="#27405A" stroke-width="3"/>
+  <rect x="18" y="26" width="38" height="108" rx="7" fill="#17304A"/><rect x="61" y="26" width="38" height="108" rx="7" fill="#17304A"/><rect x="104" y="26" width="38" height="108" rx="7" fill="#17304A"/>
+  <rect x="23" y="34" width="28" height="14" rx="4" fill="#5F7B96"/><rect x="23" y="53" width="28" height="14" rx="4" fill="#5F7B96"/><rect x="23" y="72" width="28" height="14" rx="4" fill="#5F7B96"/>
+  <rect x="66" y="34" width="28" height="14" rx="4" fill="#4FD1C5"/><rect x="66" y="53" width="28" height="14" rx="4" fill="#4FD1C5"/>
+  <rect x="109" y="34" width="28" height="14" rx="4" fill="#4FD1C5"/>
+  <rect x="73" y="78" width="30" height="16" rx="4" fill="#0F1B2A" stroke="#F6AD55" stroke-width="3" transform="rotate(-6 88 86)"/>
+</svg>

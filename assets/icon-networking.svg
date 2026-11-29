@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Network topology icon" fill="none" stroke="#14909F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="24" cy="10" r="4"/><circle cx="9" cy="36" r="4"/><circle cx="39" cy="36" r="4"/>
+  <path d="M22 14 L11 32 M26 14 L37 32 M13 36 H35" />
+  <circle cx="24" cy="28" r="2.5" stroke="#D97706"/>
+</svg>
